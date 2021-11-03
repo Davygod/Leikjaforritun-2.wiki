@@ -1,1 +1,1 @@
-Welcome to the Leikjaforritun-2 wiki!
+Velkomin í Leikjaforritun-2. Skoðið verkefnin í gegnum "Efnisyfirlit"
