@@ -4,3 +4,5 @@
 
 ## Spilun og samantekt
 Leikurinn er í tilraunastigi; fyrsta borðið hefur bara hetjuna sem getur ekki skaðað óvini sína né þeir hana og ekki er ennþá hægt að færa sig í næsta borð. Einungis gluggarnir virka, þó svo að það þurfi að laga stærðina([Sjá myndband](https://github.com/Davygod/Leikjaforritun-2/blob/main/Myndband.mp4)).
+
+* [Niðurhala leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Build.zip)
