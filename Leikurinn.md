@@ -7,4 +7,4 @@ Leikurinn er í tilraunastigi; fyrsta borðið hefur bara hetjuna, sem getur ekk
 
 * [Spilun á leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Myndband.mp4)
 * [Niðurhala leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Build.zip)
-* [Vinnuferill samkvæmt Clockify](https://clockify.me/tracker)
+* [Tímayfirlit samkvæmt Clockify](https://clockify.me/tracker)
