@@ -8,4 +8,5 @@ Leikurinn er í tilraunastigi; fyrsta borðið hefur bara hetjuna og ræningjana
 * [Spilun á leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Myndband.mp4)
 * [Nýrri spilun á leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Myndband2.mp4)
 * [Niðurhala leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Build/Build.zip)
+* [Skrifturnar](https://github.com/Davygod/Leikjaforritun-2/tree/main/Skriftur)
 * [Tímayfirlit samkvæmt Clockify](https://clockify.me/tracker)
