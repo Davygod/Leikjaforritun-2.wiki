@@ -6,5 +6,6 @@
 Leikurinn er í tilraunastigi; fyrsta borðið hefur bara hetjuna og ræningjana, sem geta ekki skaðað hana þó svo að hún getur bæði skaðað **og** fellt þá. Það er hægt að færa yfir í næsta borð og endagluggann í lokin en fyrst að óvinirnir geta ekki meitt hetjuna verður ekki hægt að fara í leik-lokið-gluggann þar sem hún mun ekki heldur geta dáið. Í byrjunarglugganum er hægt að velja að fara í stillingar-gluggann til þess að breyta stýringu hetjunnar; það er hægt að nota stafalykla til að færa hetjuna og einn í viðbót til að nota sverðárás en það er líka hægt að nota örvalyklanna til að færa hetjuna og bil-lykilinn fyrir sverðárás. Takkarnir í stillingum eiga að velja aðrahvora af þessum tveimur en sú fyrri er sú upprunalega. Því miður er ekki búið að setja þá uppsetningu fyrir valmöguleikana þannig að á meðan það er hægt að nota stafalyklana, er einnig hægt, á sama tíma, að nota örvalyklana.
 
 * [Spilun á leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Myndband.mp4)
-* [Niðurhala leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Build.zip)
+* [Nýrri spilun á leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Myndband2.mp4)
+* [Niðurhala leik](https://github.com/Davygod/Leikjaforritun-2/blob/main/Build/Build.zip)
 * [Tímayfirlit samkvæmt Clockify](https://clockify.me/tracker)
